@@ -5,7 +5,7 @@ const rateLimit = require("express-rate-limit");
 const logRoutes = require("./routes/logRoutes");
 
 const app = express();
-const PORT = process.env.PORT || 5005;
+const PORT = process.env.PORT || 8080;
 
 // ── Health check (before all middleware — lets probes through instantly) ──────
 app.get("/health", (req, res) => {
