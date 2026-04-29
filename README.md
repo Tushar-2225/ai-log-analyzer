@@ -3,8 +3,8 @@
 > A full-stack tool using Google Gemini Pro to identify root causes in system logs. Built for the Cognizant Ace Team program.
 
 ## Live Demo & Links
-- **Frontend (Vercel)**: [Insert Vercel URL Here](#)
-- **Backend (Render)**: [Insert Render URL Here](#)
+- **Frontend (Vercel)**: https://ai-log-analyzer-swart.vercel.app/
+- **Backend (Render)**: https://ai-log-analyzer-q7hj.onrender.com
 
 ## Key Features
 - **Real-time log file parsing and AI analysis**: Effortlessly upload application or server logs and get instant architectural root-cause insights.
